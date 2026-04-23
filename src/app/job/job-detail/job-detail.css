@@ -1,0 +1,116 @@
+/* 🌌 Background */
+:host {
+  display: block;
+  min-height: 100vh;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: Arial, sans-serif;
+}
+
+/* 📦 Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 💎 Card */
+.card {
+  width: 420px;
+  padding: 30px;
+  border-radius: 18px;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  color: white;
+  text-align: center;
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  transition: 0.3s;
+
+  /* ✨ Animation */
+  animation: fadeIn 0.6s ease;
+}
+
+/* hover */
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* 🧾 Title (Gradient) */
+.card h1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  -webkit-text-fill-color: transparent;
+}
+
+/* 📄 Text */
+.card p {
+  margin: 10px 0;
+  opacity: 0.9;
+}
+
+/* line */
+.card hr {
+  margin: 20px 0;
+  border: none;
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+}
+
+/* 🚀 Button */
+.card button {
+  margin-top: 15px;
+  padding: 12px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* ✨ Glow hover */
+.card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 198, 255, 0.6);
+}
+
+/* ❌ Not Found */
+.not-found {
+  text-align: center;
+  color: white;
+  margin-top: 50px;
+  font-size: 16px;
+}
+
+/* 🎬 Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

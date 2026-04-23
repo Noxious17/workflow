@@ -1,0 +1,108 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+
+  min-height: 100vh;
+  padding-top: 60px;
+
+  background:
+    linear-gradient(rgba(255, 117, 140, 0.6), rgba(255, 126, 179, 0.6)),
+    url('https://images.unsplash.com/photo-1508780709619-79562169bc64');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+/* 🔥 Card Form */
+form {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px); /* glass effect */
+  padding: 30px;
+  width: 340px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Labels */
+label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+/* Inputs + Select */
+input, select {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Focus Effect */
+input:focus, select:focus {
+  border-color: #ff758c;
+  box-shadow: 0 0 6px rgba(255,117,140,0.5);
+}
+
+/* Button */
+button {
+  padding: 12px;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Hover */
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Link */
+p {
+  text-align: center;
+  margin-top: 10px;
+}
+
+a {
+  color: #ff758c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

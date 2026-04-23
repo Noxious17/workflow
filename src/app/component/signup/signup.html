@@ -1,0 +1,31 @@
+
+<app-navbar></app-navbar>
+<div class="signup-container">
+
+  <form (ngSubmit)="onSignup()">
+
+    <h2>Creat Account</h2>
+    <label>username:</label>
+    <input type="text" [(ngModel)]="username" name="username" required>
+
+    <label>Email:</label>
+    <input type="email" [(ngModel)]="email" name="email" required>
+
+    <label>Select Role:</label>
+    <select [(ngModel)]="role" name="role" required>
+      <option value="freelancer">Freelancer</option>
+      <option value="employer">Employer</option>
+    </select>
+
+    <label>Password</label>
+    <input type="password" [(ngModel)]="password" name="password" required>
+    <button type="submit">Signup</button>
+
+    <p>
+      Already Have An account
+      <a routerLink="/">login</a>
+    </p>
+
+  </form>
+
+</div>

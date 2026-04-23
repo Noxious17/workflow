@@ -1,0 +1,38 @@
+<app-navbar></app-navbar>
+
+<div class="container">
+
+  <h2>Welcome Employer {{username}} 👔</h2>
+
+  <!-- 🔥 ONLY BUTTON -->
+  <div class="top-bar">
+    <a routerLink="/create-job" class="post-btn">
+      ➕ Post New Job
+    </a>
+  </div>
+
+  <h3>Your Posted Jobs</h3>
+
+  <div class="job-list">
+
+    <div class="job-card" *ngFor="let job of jobs; let i = index">
+
+      <h3>{{job.title}}</h3>
+      <p>🏢 {{job.company}}</p>
+      <p>💰 ₹{{job.budget}}</p>
+
+      <button (click)="deleteJob(i)" class="delete-btn">
+        Delete ❌
+      </button>
+
+    </div>
+
+  </div>
+
+  <p *ngIf="jobs.length === 0" class="no-data">
+    No jobs posted yet 😢
+  </p>
+
+</div>
+
+<app-footer></app-footer>

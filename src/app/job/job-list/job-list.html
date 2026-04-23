@@ -1,0 +1,27 @@
+<app-navbar></app-navbar>
+
+<div class="container">
+
+  <h2>💼 Available Jobs</h2>
+
+  <div class="job-list">
+
+    <div class="job-card" *ngFor="let job of jobs; let i = index">
+
+      <h3>{{job.title}}</h3>
+      <p>🏢 {{job.company || 'N/A'}}</p>
+      <p>💰 ₹{{job.budget}}</p>
+
+      <button (click)="viewJob(i)">
+        View Details 👁️
+      </button>
+
+    </div>
+
+  </div>
+
+  <p *ngIf="jobs.length === 0">No jobs available 😢</p>
+
+</div>
+
+<app-footer></app-footer>

@@ -1,0 +1,53 @@
+<app-navbar></app-navbar>
+<div *ngIf="!showForgot">
+
+  <form (ngSubmit)="onLogin()">
+    <label>Username:</label>
+    <input type="text" [(ngModel)]="username" name="username" required>
+
+    <label>Password:</label>
+    <input type="password" [(ngModel)]="password" name="password" required>
+
+    <button type="submit">Login</button>
+
+    <div class="form-footer">
+      <a href="#" (click)="toggleForgot(); $event.preventDefault()">
+        Forgot Password
+      </a>
+    </div>
+
+    <hr>
+
+    <div class="signup-section">
+      <p>Don't have account</p>
+      <a routerLink="/signup">Create New Account</a>
+    </div>
+  </form>
+
+</div>
+
+<!-- FORGOT FORM -->
+<div *ngIf="showForgot">
+
+  <form (ngSubmit)="onReset()">
+    <h3>Reset Password</h3>
+
+    <input
+      type="email"
+      [(ngModel)]="email"
+      name="email"
+      placeholder="Enter your email"
+      required>
+
+    <button type="submit">Send Reset Link</button>
+
+    <p>
+      <a href="#" (click)="toggleForgot(); $event.preventDefault()">
+        Back to Login
+      </a>
+    </p>
+
+  </form>
+
+</div>
+

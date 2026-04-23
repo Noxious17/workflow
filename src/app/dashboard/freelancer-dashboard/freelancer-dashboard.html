@@ -1,0 +1,47 @@
+<app-navbar></app-navbar>
+
+<div class="container">
+
+  <div class="hero">
+    <h1>Welcome {{username}} 👋</h1>
+    <p>Find your dream freelance jobs 🚀</p>
+  </div>
+
+  <div class="top-bar">
+
+    <input
+      type="text"
+      [(ngModel)]="searchText"
+      placeholder="Search jobs..."
+    >
+
+    <select [(ngModel)]="selectedCategory">
+      <option value="all">All</option>
+      <option value="frontend">Frontend</option>
+      <option value="angular">Angular</option>
+      <option value="ui">UI</option>
+    </select>
+
+    <button class="clear-btn" (click)="clearSearch()">Clear</button>
+
+  </div>
+<button (click)="goToJobListPage()">
+  Go To Job List Page 📄
+</button>
+  <div class="job-list">
+
+    <div class="job-card" *ngFor="let job of filteredJobs">
+      <h3>{{job.title}}</h3>
+      <p>🏢 {{job.company}}</p>
+      <p>💰 ₹{{job.budget}}</p>
+      <button (click)="applyJob(job)">Apply 🚀</button>
+    </div>
+
+  </div>
+
+  <p *ngIf="filteredJobs.length === 0" class="no-data">
+    No jobs found 😢
+  </p>
+
+</div>
+<app-footer></app-footer>

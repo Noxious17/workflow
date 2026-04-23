@@ -1,0 +1,30 @@
+
+
+<div class="create-job-container">
+
+  <h2>Post a Job 🚀</h2>
+
+  <form (ngSubmit)="onCreateJob()">
+
+    <label>Job Title</label>
+    <input type="text" [(ngModel)]="jobData.title" name="title" required>
+
+    <label>Description</label>
+    <textarea [(ngModel)]="jobData.description" name="description" required></textarea>
+
+    <label>Budget (₹)</label>
+    <input type="number" [(ngModel)]="jobData.budget" name="budget" required>
+
+    <label>Skills Required</label>
+    <input type="text" [(ngModel)]="jobData.skills" name="skills" placeholder="e.g Angular, Node">
+
+    <label>Deadline</label>
+    <input type="date" [(ngModel)]="jobData.deadline" name="deadline">
+
+    <button type="submit">Post Job</button>
+
+  </form>
+
+</div>
+
+
